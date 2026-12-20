@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Parking Management System Using Arduino Uno"
+type: software
+authors:
+  - given-names: "Md. Abu"
+    family-names: "Sayed"
+    affiliation: "Dept. of Computer Science and Engineering, European University of Bangladesh, Dhaka, Bangladesh"
+version: "1.0.0"
+date-released: "2026-12-19"
+license: MIT
+abstract: "Arduino UNO parking management controller (two IR sensors, servo gate, I2C LCD), a host test bench for the firmware, and the accompanying IEEE-format paper."
+keywords:
+  - Arduino UNO
+  - embedded systems
+  - parking management
+  - infrared sensor
+  - smart parking
